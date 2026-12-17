@@ -31,26 +31,23 @@ O grupo utilizou a linguagem **Dart** com o framework **Flutter** (versão web) 
 
 Para rodar o projeto é necessário ter o [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado e um navegador (por exemplo, o Google Chrome).
 
-O projeto foi construído a partir da estrutura de um projeto-base em Flutter da disciplina (Ddm-2026-2), aproveitando a organização de pastas, o tema, as configurações e o roteamento. As partes de login, Firebase, salvamento de dados e o jogo original foram removidas.
 
 ## Passo a passo
 
-1. Recebemos o projeto-base em Flutter e analisamos sua estrutura (rotas, tema, provedores de estado e configurações).
-2. Removemos o login, o Firebase e todo o salvamento de dados (`shared_preferences`), deixando as preferências apenas em memória (`lib/providers/settings_provider.dart`).
-3. Definimos o conceito do site: um kit de ferramentas de cibersegurança com visual de terminal, em vez de um jogo.
-4. Criamos o tema escuro com verde fósforo, a fonte monoespaçada, o efeito de scanlines de CRT e a chuva de código da home (`lib/core/theme/`, `lib/widgets/crt_overlay.dart` e `lib/widgets/matrix_rain.dart`).
-5. Implementamos a lógica pura de cada lab, separada da interface e testável (`lib/labs/`):
+1. Defini o conceito do site: um kit de ferramentas de cibersegurança com visual de terminal, em vez de um jogo.
+2. Criei o tema escuro com verde fósforo, a fonte monoespaçada, o efeito de scanlines de CRT e a chuva de código da home (`lib/core/theme/`, `lib/widgets/crt_overlay.dart` e `lib/widgets/matrix_rain.dart`).
+3. Implementei a lógica pura de cada lab, separada da interface e testável (`lib/labs/`):
    - `cipher_algos.dart`: cifras e codificações
    - `hash_tools.dart`: hashes e diferença de bits
    - `password_tools.dart`: entropia, padrões fracos, tempo de quebra e gerador
    - `net_tools.dart`: cálculo CIDR e tabela de portas
    - `wiki_data.dart`: verbetes do glossário e OWASP Top 10
    - `terminal_engine.dart`: interpretador dos comandos do terminal
-6. Criamos uma tela para cada lab (`lib/features/`), usando componentes compartilhados (`lib/widgets/lab_widgets.dart`).
-7. Montamos a navegação com barra lateral no desktop e menu lateral no celular (`lib/widgets/app_shell.dart`), com as rotas em `lib/core/routing/`.
-8. Adicionamos o idioma português/inglês, o tema claro/escuro, as cores de destaque e o tamanho de texto ajustável na tela de configurações.
-9. Escrevemos testes para a lógica dos labs (`test/labs_test.dart`).
-10. Publicamos o site na Vercel a partir do build web do Flutter.
+4. Criei uma tela para cada lab (`lib/features/`), usando componentes compartilhados (`lib/widgets/lab_widgets.dart`).
+5. Montei a navegação com barra lateral no desktop e menu lateral no celular (`lib/widgets/app_shell.dart`), com as rotas em `lib/core/routing/`.
+6. Adicionei o idioma português/inglês, o tema claro/escuro, as cores de destaque e o tamanho de texto ajustável na tela de configurações.
+7. Escrevi testes para a lógica dos labs (`test/labs_test.dart`).
+8. Publiquei o site na Vercel a partir do build web do Flutter.
 
 ## Instalação
 
