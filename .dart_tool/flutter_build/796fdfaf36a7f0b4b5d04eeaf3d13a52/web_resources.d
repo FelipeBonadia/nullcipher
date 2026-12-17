@@ -1,0 +1,1 @@
+ C:\\Users\\Dell\\Desktop\\CONTAS\\novembro\\dezembro\\null-cipher\\build\\web\\manifest.json:  C:\\Users\\Dell\\Desktop\\CONTAS\\novembro\\dezembro\\null-cipher\\web\\index.html C:\\Users\\Dell\\Desktop\\CONTAS\\novembro\\dezembro\\null-cipher\\web\\manifest.json
