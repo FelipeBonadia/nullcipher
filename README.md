@@ -103,6 +103,7 @@ wiki phishing
 - **Estimativas de senha são teóricas:** o tempo de quebra considera metade do espaço de busca e hashes rápidos. Contra algoritmos lentos como argon2 ou bcrypt, o tempo real é muito maior. A detecção de padrões fracos usa uma lista pequena de senhas comuns.
 - **Cifras clássicas não são seguras:** Caesar, ROT13, Vigenère e XOR com chave curta existem aqui para fins didáticos e não devem proteger dados reais. MD5 e SHA-1 também têm colisões conhecidas.
 - **Terminal simulado:** o terminal só chama as funções dos labs do próprio site e não executa comandos reais do sistema.
+- **Terminal perde foco:** o terminal ao apertar "enter" perde o foco, sendo necessário clicar nele novamente.
 
 ## Autores
 
