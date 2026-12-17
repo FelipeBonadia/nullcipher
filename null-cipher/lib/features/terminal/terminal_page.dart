@@ -28,6 +28,14 @@ class _TerminalPageState extends ConsumerState<TerminalPage> {
   int _cursor = 0;
 
   @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _focus.requestFocus();
+    });
+  }
+
+  @override
   void dispose() {
     _input.dispose();
     _focus.dispose();
